@@ -1,4 +1,13 @@
 [
+  {
+    "date": "2027-3-1",
+    "speaker": "Anna Haensch (University of Madison, Wisconsin)",
+    "speakerurl": "https://annahaensch.com/about.html",
+    "timeplace": "4:00-5:00, SMudd 205.",
+    "title": "From Riemann Zeta to Big Data: A journey through mathematics and the lessons learned along the way",
+    "abstract": "TBA",
+    "bio": "Anna Haensch holds a PhD in mathematics and is currently a Research Associate Professor at the Data Science Institute at University of Wisconsin - Madison and is the Associate Director of the Digital Scholarship Hub at the UW-Madison Libraries. Anna works on a broad and evolving set of problems at the intersection of AI, policy, and society. She is especially excited by work that combines mathematical rigor with real-world impact. Current projects span data center policy and the energy transition, optimal strategies under opinion dynamics, and connecting AI research to state and federal legislation. She is an Associate Editor for the American Mathematical Monthly and an affiliate of the Institute for Mathematics and Democracy."
+   },   
 {
     "date": "2026-12-8",
     "speaker": "Álvaro Lozano-Robledo (University of Connecticut)",
